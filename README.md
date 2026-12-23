@@ -34,7 +34,7 @@ This repository holds only the finished app that the page opens. The source code
 **[aitela3d/blank-macos](https://github.com/aitela3d/blank-macos)**; how the phone version works is described
 [there](https://github.com/aitela3d/blank-macos/blob/main/web/README.md).
 
-Blank is under the [MIT license](https://github.com/aitela3d/blank-macos/blob/main/LICENSE); the licenses of the tools inside are in
+Blank is under the [MIT license](https://github.com/aitela3d/blank/blob/gh-pages/LICENSE); the licenses of the tools inside are in
 [licenses.txt](https://github.com/aitela3d/blank/blob/gh-pages/licenses.txt).
 
 <sub>Screenshots use made-up demo data and are from the iOS simulator.</sub>

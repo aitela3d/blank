@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" width="112" height="112" alt="Blank app icon">
+  <img src="https://raw.githubusercontent.com/aitela3d/blank-macos/main/docs/icon.png" width="128" height="128" alt="Blank app icon">
 </p>
 
 <h1 align="center">Blank for iPhone</h1>
